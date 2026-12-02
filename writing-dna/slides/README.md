@@ -1,8 +1,8 @@
 # 문체 DNA 발표자료 미리보기
 
-[원본 PDF 다운로드](https://github.com/crackjm/portfolio/raw/refs/heads/main/writing-dna/presentation.pdf) · [프로젝트로 돌아가기](../)
+[원본 PDF 파일](../presentation.pdf) · [프로젝트로 돌아가기](../)
 
-총 20쪽입니다.
+총 20쪽입니다. 원본 PDF는 파일 페이지의 **Download raw file(↓)** 버튼으로 저장할 수 있습니다.
 
 ## 1–5쪽
 
