@@ -24,7 +24,7 @@
 
 ## 프로젝트 자료
 
-- [발표자료 미리보기](slides/) · [원본 PDF 파일](presentation.pdf)
-- [시연 영상(MP4)](demo.mp4) · [원본 MOV가 있는 릴리스](https://github.com/crackjm/portfolio/releases/tag/portfolio-assets)
+- [발표자료](presentation.pdf)
+- [시연 영상(MP4)](demo.mp4)
 
 파일 페이지 오른쪽 위의 **Download raw file(↓)** 버튼으로 파일을 저장할 수 있습니다.
