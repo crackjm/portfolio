@@ -9,5 +9,5 @@
 
 ## 프로젝트 자료
 
-- [최종 발표자료(PDF)](presentation.pdf)
+- [발표자료 미리보기](slides/) · [원본 PDF 다운로드](https://github.com/crackjm/portfolio/raw/refs/heads/main/writing-dna/presentation.pdf)
 - [문체 DNA 시연 영상(MOV)](https://github.com/crackjm/portfolio/releases/download/portfolio-assets/writing-dna-demo.mov)
