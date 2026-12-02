@@ -18,7 +18,7 @@
 
 ## 발표자료
 
-[HUMAN MAP 발표자료(PPTX)](presentation-light.pptx) · [원본 PPTX가 있는 릴리스](https://github.com/crackjm/portfolio/releases/tag/portfolio-assets)
+[HUMAN MAP 발표자료](human_map.pdf)
 
 경량 PPTX는 슬라이드와 이미지를 보존합니다. 일부 내장 글꼴을 줄였으므로 해당 글꼴이 설치되어 있지 않으면 글꼴이 대체될 수 있습니다.
 
