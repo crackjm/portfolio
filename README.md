@@ -1,0 +1,11 @@
+# 박지민 포트폴리오
+
+광운대학교 정보융합학부에서 진행한 팀 프로젝트 5개입니다.
+
+| 프로젝트 | 내용 | 기술 |
+|---|---|---|
+| [문체 DNA](writing-dna/) | 한국 근대문학 작가와 내 글의 문체를 비교하는 교육용 서비스 | Python, Flask, JavaScript, 생성형 AI |
+| [따릉이와 자전거도로 안전 분석](bike-safety-analysis/) | 서울시 공공데이터를 바탕으로 자전거도로 설치 후보지 제안 | Python, pandas, SciPy, Folium |
+| [미용실 예약 관리 시스템](hair-salon-reservation/) | 디자이너·시간·시술 메뉴를 선택하는 예약 프로그램 | Java, 객체지향 프로그래밍 |
+| [HUMAN MAP](human-map/) | 친구의 방문 장소와 후기를 지도에서 확인하는 모바일 앱 | Android, 모바일 UI, 지도 시각화 |
+| [Physical AI](physical-ai/) | 카메라 영상의 모형 검출과 분류를 다룬 수업 프로젝트 | Python, Raspberry Pi, 컴퓨터 비전 |
