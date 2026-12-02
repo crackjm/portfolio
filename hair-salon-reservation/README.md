@@ -5,7 +5,7 @@
 - 역할은 5조 조장입니다.
 - 공통 클래스를 설계하고 상속, 추상화, 다형성, 캡슐화를 적용했습니다.
 - 예약 데이터는 실행 중 메모리에 보관됩니다.
-- [소스 코드](Project.java) · [개발 보고서(HWPX) 다운로드](https://github.com/crackjm/portfolio/raw/refs/heads/main/hair-salon-reservation/report.hwpx) · [발표자료(PPTX) 다운로드](https://github.com/crackjm/portfolio/raw/refs/heads/main/hair-salon-reservation/presentation.pptx)
+- [소스 코드](Project.java) · [개발 보고서(HWPX)](report.hwpx) · [발표자료(PPTX)](presentation.pptx)
 
 ## 실행
 
@@ -15,3 +15,5 @@ JDK를 설치하고 이 프로젝트 폴더에서 실행합니다.
 javac -encoding UTF-8 Project.java
 java Project
 ```
+
+파일 페이지 오른쪽 위의 **Download raw file(↓)** 버튼으로 파일을 저장할 수 있습니다.
