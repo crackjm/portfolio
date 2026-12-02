@@ -6,3 +6,8 @@
 - Python, Flask, JavaScript, Kiwi, scikit-learn을 사용했습니다.
 - POS n-gram과 TF-IDF로 특징을 추출하고, LinearSVC와 작품 단위 교차검증을 적용했습니다.
 - 생성형 AI로 문체를 변환한 글을 다시 분석해 원문과 어떤 차이가 생겼는지 비교할 수 있도록 했습니다.
+
+## 프로젝트 자료
+
+- [최종 발표자료(PDF)](presentation.pdf)
+- [문체 DNA 시연 영상(MOV)](https://github.com/crackjm/portfolio/releases/download/portfolio-assets/writing-dna-demo.mov)
