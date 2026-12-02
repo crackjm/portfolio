@@ -5,7 +5,7 @@
 - 역할은 5조 조장입니다.
 - 공통 클래스를 설계하고 상속, 추상화, 다형성, 캡슐화를 적용했습니다.
 - 예약 데이터는 실행 중 메모리에 보관됩니다.
-- [소스 코드](Project.java) · [개발 보고서](report.hwpx) · [발표자료](presentation.pptx)
+- [소스 코드](Project.java) · [개발 보고서(HWPX) 다운로드](https://github.com/crackjm/portfolio/raw/refs/heads/main/hair-salon-reservation/report.hwpx) · [발표자료(PPTX) 다운로드](https://github.com/crackjm/portfolio/raw/refs/heads/main/hair-salon-reservation/presentation.pptx)
 
 ## 실행
 
