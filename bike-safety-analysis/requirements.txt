@@ -1,0 +1,9 @@
+jupyter
+pandas
+numpy
+scipy
+matplotlib
+seaborn
+folium
+tabulate
+openpyxl
