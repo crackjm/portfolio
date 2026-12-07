@@ -41,8 +41,8 @@ ADBench의 **Campaign** 데이터는 포르투갈 은행의 전화 마케팅 기
 | 자료 | 내용 |
 | --- | --- |
 | [발표자료 PDF](presentation.pdf) | 18장 슬라이드. 데이터 탐색, 10개 모델의 비교, DTE-C·TabM 논문 설명과 결과 해석 |
-| [발표 대본 HTML](presentation-script.html) | 슬라이드별 발표 내용. 내려받아 브라우저에서 열 수 있습니다. |
 | [팀 보고서 PDF](인공지능응용_팀플_팀보고서.pdf) | LOF, One-Class SVM, TabM의 전처리, 평가 절차, 폴드별 성능과 오탐 분석 |
 | [TabM 논문 개인 보고서 PDF](tabm-individual-report.pdf) | 파라미터 공유 앙상블의 원리, 논문 결과 해석, 하위 모델 수와 추론 비용에 대한 고찰 |
+| [발표 대본 HTML](presentation-script.html) | 슬라이드별 발표 내용. 내려받아 브라우저에서 열 수 있습니다. |
 
 원본 형식의 자료는 GitHub 파일 페이지의 **Download raw file(↓)** 버튼으로 내려받을 수 있습니다.
