@@ -4,12 +4,14 @@
 
 ## 소스코드 및 분석 노트북을 확인할 수 있는 프로젝트
 
+Java 콘솔 프로그램, 이상탐지 모델의 학습·평가 노트북, 로봇팔 제어 소스 ZIP, 공공데이터 분석 노트북을 우선 검토할 수 있습니다. 각 프로젝트의 코드 공개 범위와 실제 실행 조건은 해당 README에 구분해 기록했습니다.
+
 | 프로젝트 | 목표와 결과물 | 주요 기술 | 확인 자료 |
 |---|---|---|---|
 | [미용실 예약 관리 시스템](hair-salon-reservation/) | 디자이너의 빈 시간을 조회하고 예약·요금 계산·일정 갱신을 처리하는 콘솔 프로그램 | Java, 객체지향 설계, 배열·집합, 예외 처리 | [Project.java](hair-salon-reservation/Project.java), 보고서·발표 |
-| [DOFBOT 자율 분리수거 로봇](physical-ai-dofbot/) | 폐기물 인식과 로봇팔 작업을 연결하고, 새로운 물체에 대응하는 방법을 실험한 자동 분류·이송 프로토타입 | Python, OpenCV, YOLO, Raspberry Pi, FSM, MuJoCo, LLM | [소스·자료 목록](physical-ai-dofbot/SOURCE_MAP.md), [Pi FSM 소스 ZIP](physical-ai-dofbot/07-pi-fsm-source.zip), 실기 영상·보고서 |
-| [따릉이와 자전거도로 안전 분석](bike-safety-analysis/) | 공공데이터로 겸용도로와 사고 건수의 관계를 분석하고 자전거도로 개선 후보지를 지도에 제안 | Python, pandas, SciPy, Folium, Jupyter | [분석 노트북](bike-safety-analysis/notebooks/), [발표자료](bike-safety-analysis/presentation.pdf) |
-| [인공지능응용 — 이상탐지](applied-ai-anomaly-detection/) | Campaign 데이터에서 10개 모델을 비교하고 라벨 가용성에 따른 성능 차이를 분석 | Python, scikit-learn, PyTorch, Optuna | [Colab 노트북](applied-ai-anomaly-detection/notebooks/), [PCA·AE 코드](applied-ai-anomaly-detection/src/run_pca_ae.py), [실험 보고서](applied-ai-anomaly-detection/reports/) |
+| [인공지능응용 — 이상탐지](applied-ai-anomaly-detection/) | Campaign 데이터에서 10개 모델을 비교하고 라벨 가용성에 따른 성능 차이를 분석 | Python, scikit-learn, PyTorch, Optuna | [LOF 코드](applied-ai-anomaly-detection/notebooks/Campaign_LOF_Colab.ipynb), [One-Class SVM 코드](applied-ai-anomaly-detection/notebooks/Campaign_OneClassSVM_Colab.ipynb), [TabM 코드](applied-ai-anomaly-detection/notebooks/Campaign_TabM_AppendixD_50Trials_Colab.ipynb), [PCA·AE 코드](applied-ai-anomaly-detection/src/run_pca_ae.py), [실험 보고서](applied-ai-anomaly-detection/reports/) |
+| [DOFBOT 자율 분리수거 로봇](physical-ai-dofbot/) | 폐기물 인식과 로봇팔 작업을 연결하고, 새로운 물체에 대응하는 방법을 실험한 자동 분류·이송 프로토타입 | Python, OpenCV, YOLO, Raspberry Pi, FSM, MuJoCo, LLM | [소스·자료 목록](physical-ai-dofbot/SOURCE_MAP.md), [Pi FSM 소스 ZIP](physical-ai-dofbot/07-pi-fsm-source.zip), [실기 영상](https://github.com/crackjm/portfolio/releases/tag/dofbot-demo-v1), [최종 보고서](physical-ai-dofbot/04-final-report-v2.pdf) |
+| [따릉이와 자전거도로 안전 분석](bike-safety-analysis/) | 공공데이터로 겸용도로와 사고 건수의 관계를 분석하고 자전거도로 개선 후보지를 지도에 제안 | Python, pandas, SciPy, Folium, Jupyter | [분석 노트북](bike-safety-analysis/notebooks/), [발표자료](bike-safety-analysis/presentation.pdf), [슬라이드 미리보기](bike-safety-analysis/slides/) |
 
 ## 발표자료·설계·실험 기록 중심 프로젝트
 
