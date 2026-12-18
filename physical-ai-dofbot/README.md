@@ -6,6 +6,24 @@
 
 프로젝트의 핵심 질문은 **학습하지 않은 물체가 들어와도 기존 로봇의 동작을 재사용해 분리수거할 수 있는가?**였다. 이를 해결하기 위해 YOLO와 규칙 기반 FSM을 구축하고, MuJoCo 잔차 강화학습을 시도한 다음, 시각적 판단을 LLM과 공조하는 방식으로 발전시켰다.
 
+## 실제 시연 영상 (2026.12.14)
+
+실제 DOFBOT 분리수거 로봇의 시연을 촬영한 영상 2편이다. 아래 배속 미리보기는 README에서 바로 재생할 수 있으며, 전체 영상은 각각 1080p/30fps MP4(음성 포함)로 제공한다. 배속본은 실제 소요 시간의 증거로 사용하지 않는다.
+
+### 시연 1 · 3분 27초 (미리보기 4배속, 음소거)
+
+https://github.com/user-attachments/assets/6f2555dd-acf1-4525-a71b-97503ef81e07
+
+[전체 영상 1 다운로드 (81.1 MB)](https://github.com/crackjm/portfolio/releases/download/dofbot-demo-v1/IMG_8706.mp4)
+
+### 시연 2 · 6분 20초 (미리보기 7배속, 음소거)
+
+https://github.com/user-attachments/assets/cbdf2b53-b504-4b8e-a11a-86470fd9d3fc
+
+[전체 영상 2 다운로드 (89.5 MB)](https://github.com/crackjm/portfolio/releases/download/dofbot-demo-v1/IMG_8708.mp4)
+
+[시연 영상 모아보기 (GitHub Releases)](https://github.com/crackjm/portfolio/releases/tag/dofbot-demo-v1)
+
 ## 결과 요약
 
 | 실험 | 결과 | 해석 |
