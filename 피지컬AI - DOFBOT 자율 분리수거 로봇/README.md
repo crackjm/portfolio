@@ -1,4 +1,4 @@
-# Physical AI | DOFBOT 자율 분리수거 로봇
+# 피지컬AI - DOFBOT 자율 분리수거 로봇
 
 **광운대학교 Physical AI 팀 프로젝트 · 2026.10.27–12.14 · 4인 팀**
 
