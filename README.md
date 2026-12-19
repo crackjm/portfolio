@@ -19,7 +19,7 @@ Java 콘솔 프로그램, 이상탐지 모델의 학습·평가 노트북, 로�
 |---|---|---|---|
 | [텍스트마이닝 - 문체 DNA](%ED%85%8D%EC%8A%A4%ED%8A%B8%EB%A7%88%EC%9D%B4%EB%8B%9D%20-%20%EB%AC%B8%EC%B2%B4%20DNA/) | 15명의 한국 근대문학 작가와 사용자 글의 문체를 비교하고 변환 전후를 분석하는 교육용 웹 서비스 | Python, Flask, JavaScript, Kiwi, TF-IDF, LinearSVC, 생성형 AI | [발표자료](%ED%85%8D%EC%8A%A4%ED%8A%B8%EB%A7%88%EC%9D%B4%EB%8B%9D%20-%20%EB%AC%B8%EC%B2%B4%20DNA/presentation.pdf), [시연 영상](%ED%85%8D%EC%8A%A4%ED%8A%B8%EB%A7%88%EC%9D%B4%EB%8B%9D%20-%20%EB%AC%B8%EC%B2%B4%20DNA/demo.mp4) |
 | [모바일프로그래밍 - HUMAN MAP](%EB%AA%A8%EB%B0%94%EC%9D%BC%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D%20-%20HUMAN%20MAP/) | 친구의 방문 장소와 후기를 지도에서 확인하는 Android 앱 설계 및 시연 | Android, 모바일 UI, 지도 기반 데이터 구성 | [발표자료](%EB%AA%A8%EB%B0%94%EC%9D%BC%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D%20-%20HUMAN%20MAP/human_map.pdf) |
-| [피지컬AI - 고무줄 터렛 영상 인식](%ED%94%BC%EC%A7%80%EC%BB%ACAI%20-%20%EA%B3%A0%EB%AC%B4%EC%A4%84%20%ED%84%B0%EB%A0%9B%20%EC%98%81%EC%83%81%20%EC%9D%B8%EC%8B%9D/) | Raspberry Pi 기반 모형 인식 및 색상 분류의 정확도와 오류를 비교한 수업 실험 | Python, Raspberry Pi, YOLO, CNN, NCNN | [실험 기록](%ED%94%BC%EC%A7%80%EC%BB%ACAI%20-%20%EA%B3%A0%EB%AC%B4%EC%A4%84%20%ED%84%B0%EB%A0%9B%20%EC%98%81%EC%83%81%20%EC%9D%B8%EC%8B%9D/experiment-notes.md), 설계 자료·시연 |
+| [피지컬AI - 고무줄 터렛 영상 인식](%ED%94%BC%EC%A7%80%EC%BB%ACAI%20-%20%EA%B3%A0%EB%AC%B4%EC%A4%84%20%ED%84%B0%EB%A0%9B%20%EC%98%81%EC%83%81%20%EC%9D%B8%EC%8B%9D/) | 고무줄 터렛으로 종이 표적을 맞히는 대학 수업용 실습 및 Raspberry Pi 기반 영상 인식 결과 분석(종이 표적 외 용도로 사용하지 않음) | Python, Raspberry Pi, YOLO, CNN, NCNN | [실험 기록](%ED%94%BC%EC%A7%80%EC%BB%ACAI%20-%20%EA%B3%A0%EB%AC%B4%EC%A4%84%20%ED%84%B0%EB%A0%9B%20%EC%98%81%EC%83%81%20%EC%9D%B8%EC%8B%9D/experiment-notes.md), 설계 자료·시연 |
 
 ## 포트폴리오 검토 안내
 
